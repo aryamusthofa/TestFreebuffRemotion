@@ -10,6 +10,8 @@ Proyek video promo referral `freebuff.com` berbasis **Remotion + Three.js** (`18
 ├── README.md
 ├── SPEC_VISUAL_3D_DETAIL.md          # Spesifikasi kamera 3D, properti meja kos, dan bounding-box UI
 ├── story.json                        # Single Source of Truth (1860 frame, 30fps, 6 beat, SFX, words, vo)
+├── archive/
+│   └── buffy-promo-v1/               # Arsip lengkap versi awal (v1) untuk perbandingan akhir
 ├── audio/
 │   ├── vo_hybrid.mp3                 # Master preview VO hybrid
 │   └── raw/                          # 2 file MP3 mentah ElevenLabs Rafandra (BASE + PUNCH)
@@ -33,7 +35,7 @@ Proyek video promo referral `freebuff.com` berbasis **Remotion + Three.js** (`18
     └── scene.ts                      # Scene 3D Three.js v3 (meja kos, protag bercaping, friend, Buffy)
 ```
 
-> **Catatan Kelengkapan:** Repositori ini memuat seluruh aset handoff, audio VO, referensi riset, konfigurasi `story.json`, `scripts/splice_vo.py`, dan modul `src/` inti dari arsip v3. Untuk render MP4 penuh di environment target, gabungkan bersama file template dasar `buffy-promo-project.zip` (`package.json`, `src/Main.tsx`, `src/Root.tsx`, `src/index.ts`, `src/fonts.ts`, `src/PhoneMockup.tsx`, `src/StatusBadges.tsx`, `src/WarningCard.tsx`, `src/QrCard.tsx`, `src/Overlay.tsx`, `public/creator.png`, `public/qr.png`, serta `scripts/make_audio.py`, `make_words.py`, `verify_audio.py`).
+> **Catatan Kelengkapan:** Folder utama memuat aset v3 dari `FreebuffRemotionALL.zip`, sedangkan `archive/buffy-promo-v1/` menyimpan seluruh isi `buffy-promo-project.zip` (`buffy-promo/`, `scene.buffy.html`, `skills-reference/`, `stories/buffy.json`) sebagai arsip versi awal sekaligus bahan perbandingan akhir.
 
 ## Perintah Cepat
 ```bash

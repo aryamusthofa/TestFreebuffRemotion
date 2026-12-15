@@ -1,0 +1,229 @@
+{
+ "title": "Buffy — STOP BAYAR AI CODING TIAP BULAN (37,5 detik, 9:16)",
+ "fps": 30,
+ "duration": 1125,
+ "shots": [
+  0,
+  105,
+  240,
+  390,
+  540,
+  690,
+  870,
+  1020,
+  1125
+ ],
+ "trans": [
+  {
+   "f": 105,
+   "type": "black",
+   "w": 12
+  },
+  {
+   "f": 240,
+   "type": "white",
+   "w": 10
+  },
+  {
+   "f": 390,
+   "type": "wipe",
+   "w": 14
+  },
+  {
+   "f": 540,
+   "type": "black",
+   "w": 12
+  },
+  {
+   "f": 690,
+   "type": "dusk",
+   "w": 14
+  },
+  {
+   "f": 870,
+   "type": "wipe",
+   "w": 16
+  },
+  {
+   "f": 1020,
+   "type": "black",
+   "w": 18
+  }
+ ],
+ "cues": [
+  {
+   "f": 0,
+   "t": "amblong",
+   "v": 0.42
+  },
+  {
+   "f": 0,
+   "t": "type",
+   "v": 0.45
+  },
+  {
+   "f": 0,
+   "t": "whoosh",
+   "v": 0.7
+  },
+  {
+   "f": 8,
+   "t": "boom",
+   "v": 0.55
+  },
+  {
+   "f": 30,
+   "t": "boom",
+   "v": 0.65
+  },
+  {
+   "f": 60,
+   "t": "boom",
+   "v": 0.9
+  },
+  {
+   "f": 84,
+   "t": "whoosh",
+   "v": 0.8
+  },
+  {
+   "f": 105,
+   "t": "boom",
+   "v": 0.55
+  },
+  {
+   "f": 120,
+   "t": "type",
+   "v": 0.3
+  },
+  {
+   "f": 150,
+   "t": "whoosh",
+   "v": 0.5
+  },
+  {
+   "f": 195,
+   "t": "riser",
+   "v": 0.7
+  },
+  {
+   "f": 240,
+   "t": "boom",
+   "v": 0.8
+  },
+  {
+   "f": 300,
+   "t": "whoosh",
+   "v": 0.45
+  },
+  {
+   "f": 369,
+   "t": "whoosh",
+   "v": 0.9
+  },
+  {
+   "f": 420,
+   "t": "whoosh",
+   "v": 0.5
+  },
+  {
+   "f": 519,
+   "t": "whoosh",
+   "v": 0.8
+  },
+  {
+   "f": 540,
+   "t": "boom",
+   "v": 0.7
+  },
+  {
+   "f": 545,
+   "t": "chime",
+   "v": 0.4
+  },
+  {
+   "f": 645,
+   "t": "riser",
+   "v": 0.7
+  },
+  {
+   "f": 690,
+   "t": "boom",
+   "v": 0.8
+  },
+  {
+   "f": 750,
+   "t": "type",
+   "v": 0.3
+  },
+  {
+   "f": 849,
+   "t": "whoosh",
+   "v": 0.8
+  },
+  {
+   "f": 870,
+   "t": "boom",
+   "v": 0.6
+  },
+  {
+   "f": 930,
+   "t": "chime",
+   "v": 0.45
+  },
+  {
+   "f": 980,
+   "t": "chime",
+   "v": 0.7
+  },
+  {
+   "f": 1080,
+   "t": "chime",
+   "v": 0.4
+  }
+ ],
+ "vo": [
+  {
+   "f": 8,
+   "text": "Stop bayar AI coding tiap bulan.",
+   "v": 1.0
+  },
+  {
+   "f": 120,
+   "text": "Ini Buffy. Terminal Linux penuh, langsung di browser.",
+   "v": 1.0
+  },
+  {
+   "f": 255,
+   "text": "Nggak perlu laptop. Nggak perlu kartu kredit.",
+   "v": 1.0
+  },
+  {
+   "f": 405,
+   "text": "Tulis satu perintah. File-nya langsung jadi.",
+   "v": 1.0
+  },
+  {
+   "f": 555,
+   "text": "Video ini gue bikin pakai dia.",
+   "v": 1.0
+  },
+  {
+   "f": 705,
+   "text": "Model gratisnya katanya nyaris kelas pro. Buat harian, cukup.",
+   "v": 1.0
+  },
+  {
+   "f": 885,
+   "text": "Tapi jujur: kuota harian ada batasnya. Jangan taruh kode rahasia.",
+   "v": 1.0
+  },
+  {
+   "f": 1035,
+   "text": "Kalau cocok, scan. Kalau nggak, skip aja.",
+   "v": 1.0
+  }
+ ],
+ "duck": 0.48,
+ "hero": []
+}

@@ -1,0 +1,79 @@
+{
+  "title": "Buffy — STOP BAYAR AI CODING TIAP BULAN (37,5 detik, 9:16)",
+  "fps": 30,
+  "duration": 1125,
+  "shots": [0, 105, 240, 390, 540, 690, 870, 1020, 1125],
+  "trans": [
+    {"f": 105, "type": "black", "w": 12, "a": [["whoosh", -21, 0.8], ["boom", 0, 0.55]]},
+    {"f": 240, "type": "white", "w": 10, "a": [["riser", -45, 0.7], ["boom", 0, 0.8]]},
+    {"f": 390, "type": "wipe", "w": 14, "a": [["whoosh", -21, 0.9]]},
+    {"f": 540, "type": "black", "w": 12, "a": [["whoosh", -21, 0.8], ["boom", 0, 0.7]]},
+    {"f": 690, "type": "dusk", "w": 14, "a": [["riser", -45, 0.7], ["boom", 0, 0.8]]},
+    {"f": 870, "type": "wipe", "w": 16, "a": [["whoosh", -21, 0.8], ["boom", 0, 0.6]]},
+    {"f": 1020, "type": "black", "w": 18, "a": [["chime", -40, 0.7]]}
+  ],
+  "cues": [
+    {"f": 0, "t": "amblong", "v": 0.42},
+    {"f": 0, "t": "whoosh", "v": 0.7},
+    {"f": 0, "t": "type", "v": 0.45},
+    {"f": 8, "t": "boom", "v": 0.55},
+    {"f": 30, "t": "boom", "v": 0.65},
+    {"f": 60, "t": "boom", "v": 0.9},
+    {"f": 120, "t": "type", "v": 0.3},
+    {"f": 150, "t": "whoosh", "v": 0.5},
+    {"f": 300, "t": "whoosh", "v": 0.45},
+    {"f": 420, "t": "whoosh", "v": 0.5},
+    {"f": 545, "t": "chime", "v": 0.4},
+    {"f": 750, "t": "type", "v": 0.3},
+    {"f": 930, "t": "chime", "v": 0.45},
+    {"f": 1080, "t": "chime", "v": 0.4}
+  ],
+  "hero": [],
+  "vo": [
+    {"f": 8, "text": "Stop bayar AI coding tiap bulan.", "v": 1.0},
+    {"f": 120, "text": "Ini Buffy. Terminal Linux penuh, langsung di browser.", "v": 1.0},
+    {"f": 255, "text": "Nggak perlu laptop. Nggak perlu kartu kredit.", "v": 1.0},
+    {"f": 405, "text": "Tulis satu perintah. File-nya langsung jadi.", "v": 1.0},
+    {"f": 555, "text": "Video ini gue bikin pakai dia.", "v": 1.0},
+    {"f": 705, "text": "Model gratisnya katanya nyaris kelas pro. Buat harian, cukup.", "v": 1.0},
+    {"f": 885, "text": "Tapi jujur: kuota harian ada batasnya. Jangan taruh kode rahasia.", "v": 1.0},
+    {"f": 1035, "text": "Kalau cocok, scan. Kalau nggak, skip aja.", "v": 1.0}
+  ],
+  "duck": 0.48,
+  "words": [
+    {"t": "AI CODING", "f0": 8, "f1": 52, "size": 0.105, "x": 0.06, "y": 0.15, "c": "#B6FF3C"},
+    {"t": "MASIH BAYAR?", "f0": 34, "f1": 78, "size": 0.088, "x": 0.06, "y": 0.30, "c": "#FFFFFF"},
+    {"t": "TIAP BULAN.", "f0": 66, "f1": 103, "size": 0.10, "x": 0.06, "y": 0.45, "c": "#FFFFFF"},
+    {"t": "INI BUFFY", "f0": 120, "f1": 182, "size": 0.115, "x": 0.06, "y": 0.15, "c": "#B6FF3C"},
+    {"t": "TERMINAL PENUH", "f0": 176, "f1": 238, "size": 0.062, "x": 0.05, "y": 0.32, "c": "#FFFFFF"},
+    {"t": "TANPA LAPTOP", "f0": 255, "f1": 322, "size": 0.075, "x": 0.06, "y": 0.17, "c": "#FFFFFF"},
+    {"t": "TANPA KARTU", "f0": 316, "f1": 388, "size": 0.085, "x": 0.06, "y": 0.32, "c": "#B6FF3C"},
+    {"t": "1 PERINTAH", "f0": 405, "f1": 462, "size": 0.095, "x": 0.06, "y": 0.19, "c": "#B6FF3C"},
+    {"t": "LANGSUNG JADI", "f0": 456, "f1": 538, "size": 0.068, "x": 0.05, "y": 0.35, "c": "#FFFFFF"},
+    {"t": "GUE YANG BIKIN", "f0": 555, "f1": 632, "size": 0.062, "x": 0.05, "y": 0.14, "c": "#B6FF3C"},
+    {"t": "VIDEO INI", "f0": 626, "f1": 688, "size": 0.105, "x": 0.06, "y": 0.45, "c": "#FFFFFF"},
+    {"t": "KATANYA", "f0": 705, "f1": 758, "size": 0.085, "x": 0.06, "y": 0.13, "c": "#FFFFFF"},
+    {"t": "NYARIS KELAS PRO", "f0": 752, "f1": 862, "size": 0.058, "x": 0.05, "y": 0.26, "c": "#B6FF3C"},
+    {"t": "JUJUR AJA", "f0": 885, "f1": 936, "size": 0.088, "x": 0.06, "y": 0.15, "c": "#FFFFFF"},
+    {"t": "ADA BATAS", "f0": 930, "f1": 1000, "size": 0.098, "x": 0.06, "y": 0.29, "c": "#B6FF3C"},
+    {"t": "DATA BUAT IKLAN", "f0": 994, "f1": 1018, "size": 0.052, "x": 0.05, "y": 0.43, "c": "#FFFFFF"},
+    {"t": "SCAN", "f0": 1035, "f1": 1122, "size": 0.13, "x": 0.06, "y": 0.02, "c": "#B6FF3C"}
+  ],
+  "beats": [
+    {"name": "HOOK", "f0": 0, "f1": 105, "note": "tiga teks slam 8/34/66, boom tiap slam, kota meletup; narasi langsung menyebut kerugian (bayar tiap bulan)"},
+    {"name": "KENALAN", "f0": 105, "f1": 240, "note": "laptop nyala, terminal Linux tampil, kode keluar layar jadi blok 3D"},
+    {"name": "BUKTI_RINGAN", "f0": 240, "f1": 390, "note": "kamera naik dari meja, kota neon muncul: tanpa laptop, tanpa kartu kredit"},
+    {"name": "BUKTI_KERJA", "f0": 390, "f1": 540, "note": "fly-by gang neon rendah, blok kode menyusun gedung = satu perintah jadi file"},
+    {"name": "KARAKTER", "f0": 540, "f1": 690, "note": "orbit meja, foto pembuat video (public/creator.png) muncul di kartu"},
+    {"name": "KLAIM_JUJUR", "f0": 690, "f1": 870, "note": "crane naik, semua lampu kota menyala: klaim 'nyaris kelas pro' dengan kata 'katanya'"},
+    {"name": "BATAS", "f0": 870, "f1": 1020, "note": "maskot dekat kamera, satu gedung padam = batas kuota + data untuk iklan"},
+    {"name": "CTA", "f0": 1020, "f1": 1125, "note": "pull back tinggi, kartu QR + freebuff.com, link di bio"}
+  ],
+  "verify": [
+    "Klaim 'nyaris kelas pro' disampaikan sebagai kutipan vendor ('katanya') + dibatasi 'buat harian'. Jangan hapus kata 'katanya'.",
+    "Kuota harian: 5 jam Efficient / 2 jam Flash / 1 jam Fast untuk akun Indonesia. Jangan menambah angka lain di layar.",
+    "Nama brand lain (Claude/ChatGPT/Gemini) hanya di caption, bukan di layar dan bukan di VO.",
+    "Link QR = link referral pemilik akun; jangan diganti tanpa izin.",
+    "Wajib sebut 'link referral' di caption/komentar: ini konten afiliasi."
+  ]
+}
