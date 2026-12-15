@@ -1,0 +1,72 @@
+{
+  "title": "Buffy v3 — Underdog + Upgrade Loop + Kejujuran BYOK (62 detik, 9:16)",
+  "fps": 30,
+  "duration": 1860,
+  "shots": [0, 150, 330, 645, 975, 1575, 1860],
+  "trans": [
+    {"f": 150, "type": "whip", "w": 10, "a": [["whoosh", -21, 0.75], ["boom", 0, 0.55]]},
+    {"f": 330, "type": "black", "w": 12, "a": [["riser", -45, 0.65], ["boom", 0, 0.75]]},
+    {"f": 645, "type": "white", "w": 12, "a": [["riser", -45, 0.7], ["boom", 0, 0.85]]},
+    {"f": 975, "type": "dusk", "w": 14, "a": [["whoosh", -21, 0.75], ["chime", 0, 0.6]]},
+    {"f": 1575, "type": "black", "w": 14, "a": [["chime", -20, 0.7], ["boom", 0, 0.6]]}
+  ],
+  "cues": [
+    {"f": 0, "t": "amb", "v": 0.34},
+    {"f": 880, "t": "amb", "v": 0.34},
+    {"f": 0, "t": "whoosh", "v": 0.7},
+    {"f": 6, "t": "boom", "v": 0.65},
+    {"f": 95, "t": "boom", "v": 0.8},
+    {"f": 165, "t": "horn", "v": 0.32},
+    {"f": 250, "t": "horn", "v": 0.32},
+    {"f": 350, "t": "type", "v": 0.45},
+    {"f": 430, "t": "chime", "v": 0.55},
+    {"f": 510, "t": "chime", "v": 0.55},
+    {"f": 585, "t": "type", "v": 0.45},
+    {"f": 665, "t": "chime", "v": 0.55},
+    {"f": 830, "t": "boom", "v": 0.65},
+    {"f": 1000, "t": "chime", "v": 0.45},
+    {"f": 1260, "t": "chime", "v": 0.55},
+    {"f": 1600, "t": "chime", "v": 0.6},
+    {"f": 1750, "t": "chime", "v": 0.55}
+  ],
+  "hero": [],
+  "vo": [
+    {"f": 3, "file": "vo/01.wav", "text": "Temen gue ngakak pas gue bilang mau bikin aplikasi, cuma modal HP, nol rupiah."},
+    {"f": 155, "file": "vo/02.wav", "text": "Katanya ngoding wajib laptop belasan juta, plus langganan AI ratusan ribu tiap bulan."},
+    {"f": 335, "file": "vo/03.wav", "text": "Gue buka browser HP, masuk ke Buffy. Langsung dapat Cloud Sandbox dan terminal Linux penuh—gak makan memori HP, bisa konek GitHub dan pasang aturan proyek sendiri."},
+    {"f": 650, "file": "vo/04.wav", "text": "Bahkan video yang lagi lu tonton ini, gue rakitnya pakai itu. Buat harian dan prototipe, katanya performanya udah mendekati kelas pro, meski bukan buat refactor raksasa."},
+    {"f": 980, "file": "vo/05.wav", "text": "Tapi biar jujur, akun Indonesia gak unlimited: jatahnya 5 jam Efficient, 2 jam Flash, atau 1 jam Fast per hari, reset jam 12 malam. Kalau habis? Tinggal colok API key gratis sendiri lewat fitur BYOK. Dan ingat: jangan taruh file env atau kode rahasia kantor, karena ada iklan dan data dipakai pelatihan."},
+    {"f": 1580, "file": "vo/06.wav", "text": "Temen gue yang tadi ketawa, sekarang malah minta link-nya. Link referral gratisnya udah gue taruh di bio. Mau gue tes bikin project apa lagi? Tulis di komentar."}
+  ],
+  "duck": 0.42,
+  "words": [
+    {"t": "BIKIN APP", "f0": 6, "f1": 75, "size": 0.090, "x": 0.06, "y": 0.12, "c": "#FFFFFF"},
+    {"t": "MODAL HP?", "f0": 55, "f1": 115, "size": 0.090, "x": 0.06, "y": 0.24, "c": "#B6FF3C"},
+    {"t": "RP 0.", "f0": 95, "f1": 145, "size": 0.125, "x": 0.06, "y": 0.37, "c": "#B6FF3C"},
+
+    {"t": "CLOUD SANDBOX", "f0": 350, "f1": 470, "size": 0.075, "x": 0.06, "y": 0.10, "c": "#B6FF3C"},
+    {"t": "NOL MEMORI HP", "f0": 495, "f1": 635, "size": 0.064, "x": 0.06, "y": 0.72, "c": "#FFFFFF"},
+
+    {"t": "VIDEO INI", "f0": 655, "f1": 780, "size": 0.082, "x": 0.06, "y": 0.11, "c": "#FFFFFF", "maxW": 0.40},
+    {"t": "DIBIKIN PAKE INI", "f0": 755, "f1": 890, "size": 0.060, "x": 0.06, "y": 0.22, "c": "#B6FF3C", "maxW": 0.40},
+    {"t": "KATANYA: NYARIS PRO", "f0": 860, "f1": 970, "size": 0.056, "x": 0.06, "y": 0.69, "c": "#FFFFFF"},
+
+    {"t": "JUJUR AJA:", "f0": 985, "f1": 1110, "size": 0.086, "x": 0.06, "y": 0.12, "c": "#B6FF3C"},
+    {"t": "SOLUSI: BYOK GRATIS", "f0": 1255, "f1": 1400, "size": 0.064, "x": 0.06, "y": 0.70, "c": "#3CF2FF"}
+  ],
+  "beats": [
+    {"name": "HOOK_EJEKAN", "f0": 0, "f1": 150, "note": "Temen ngejek di kamar kos, protagonis santai pegang HP; hook tanpa bau iklan"},
+    {"name": "MASALAH_PENOLAKAN", "f0": 150, "f1": 330, "note": "Ikon laptop mahal & langganan bulanan dicoret merah"},
+    {"name": "UPGRADE_CLOUD_HP", "f0": 330, "f1": 645, "note": "Mockup layar HP buka Cloud Sandbox freebuff.com + badge status bertahap"},
+    {"name": "TWIST_REACTION", "f0": 645, "f1": 975, "note": "Pull-back timeline 3D + Reaction Card foto asli (creator.png) + klaim 'katanya nyaris pro'"},
+    {"name": "BATAS_JUJUR_BYOK", "f0": 975, "f1": 1575, "note": "WarningCard bersih: kuota 5j/2j/1j + trik BYOK + larangan .env/rahasia kantor"},
+    {"name": "PAYOFF_CTA", "f0": 1575, "f1": 1860, "note": "Temen minta link + Link referral di bio + comment bait"}
+  ],
+  "verify": [
+    "Klaim 'mendekati kelas pro' disampaikan sebagai kutipan ('katanya') + dibatasi 'harian dan prototipe'.",
+    "Kuota harian resmi akun Indonesia: 5 jam Efficient / 2 jam Flash / 1 jam Fast.",
+    "Menyebut solusi BYOK dan larangan file .env / kode rahasia kantor.",
+    "Tidak menyebut merek kompetitor di layar maupun VO.",
+    "Link QR = link referral pemilik akun dan disebut jujur sebagai 'link referral'."
+  ]
+}

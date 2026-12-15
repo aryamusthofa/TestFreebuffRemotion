@@ -1,0 +1,18 @@
+# Dependencies & build outputs
+node_modules/
+out/
+dist/
+build/
+.remotion/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
